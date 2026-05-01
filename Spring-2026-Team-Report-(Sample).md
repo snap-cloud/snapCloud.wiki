@@ -1,9 +1,8 @@
-> [!NOTE]
-> This is a sample project summary used as a demo, but applied to the Snap!Cloud repo.
-
 ## Summary
+<!-- 2-3 sentences for each of these sections -->
 
 ## Epics and Major Features Completed
+<! -- Link to PR or issue numbers as needed. -->
 
 ## Future Work
 
